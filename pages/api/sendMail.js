@@ -50,7 +50,6 @@
 //       `,
 //         attachments: [],
 //       };
-
 //       if (files.attachment) {
 //         const attachments = Array.isArray(files.attachment) ? files.attachment : [files.attachment];
 //         attachments.forEach((file) => {
