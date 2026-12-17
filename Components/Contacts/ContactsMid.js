@@ -1,5 +1,4 @@
 import { Heading, Stack, Container } from "@chakra-ui/react";
-import Form from "./Form";
 import ContactsList from "./ContactsList";
 
 export default function ContactsMid(props) {
@@ -20,7 +19,6 @@ export default function ContactsMid(props) {
       </Heading>
       <Stack direction={{ base: "column", xl: "row" }} spacing="5rem" align="center">
         <ContactsList data={props.data} />
-        {/* <Form data={props.data} locale={props.locale} /> */}
       </Stack>
     </Container>
   );

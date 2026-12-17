@@ -1,5 +1,4 @@
 import Head from "next/head";
-import emailjs from "@emailjs/browser";
 import * as prismic from "@prismicio/client";
 import sm from "../sm.json";
 import dynamic from "next/dynamic";
@@ -33,9 +32,6 @@ export async function getStaticProps({ locale }) {
     props: {
       page,
       foot,
-      SERVICE_ID: process.env.SERVICE_ID,
-      TEMPLATE_ID: process.env.TEMPLATE_ID,
-      KEY: process.env.KEY,
       locale,
     },
   };
