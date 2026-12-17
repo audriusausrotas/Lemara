@@ -17,14 +17,15 @@ function InputTotal(props) {
     <InputGroup w={["90%", "25rem"]} m="auto" mt="1">
       <Hide below="sm">
         <InputLeftAddon
-          children={<Icon as={CalendarIcon} w={6} h={6} />}
           color="blue.400"
           w={14}
           mb={1}
           data-id="ttl"
           _hover={{ bg: "blue.400", color: "white" }}
           onClick={props.paste}
-        />
+        >
+          <Icon as={CalendarIcon} w={6} h={6} />
+        </InputLeftAddon>
       </Hide>
       <Input
         placeholder="Enter Total Value"
@@ -37,13 +38,14 @@ function InputTotal(props) {
       />
       <Hide below="sm">
         <InputRightElement
-          children={<Icon as={DeleteIcon} w={6} h={6} />}
           borderRadius="6"
           color="red"
           data-id="ttl"
           _hover={{ bg: "red.500", color: "white" }}
           onClick={props.clear}
-        />
+        >
+          <Icon as={DeleteIcon} w={6} h={6} />
+        </InputRightElement>
       </Hide>
     </InputGroup>
   );

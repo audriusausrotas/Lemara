@@ -17,7 +17,6 @@ function InputField(props) {
     <InputGroup w={["90%", "25rem"]} m="auto">
       <Hide below="sm">
         <InputLeftAddon
-          children={<Icon as={CalendarIcon} w="6" h="6" />}
           color="blue.400"
           bg="white"
           data-id="inp"
@@ -25,7 +24,9 @@ function InputField(props) {
           mb="1"
           _hover={{ bg: "blue.400", color: "white" }}
           onClick={props.paste}
-        />
+        >
+          <Icon as={CalendarIcon} w="6" h="6" />
+        </InputLeftAddon>
       </Hide>
       <Input
         placeholder="Enter Data"
@@ -36,13 +37,14 @@ function InputField(props) {
       />
       <Hide below="sm">
         <InputRightElement
-          children={<Icon as={DeleteIcon} w={6} h={6} />}
           borderRadius="6"
           color="red"
           data-id="inp"
           _hover={{ bg: "red.500", color: "white" }}
           onClick={props.clear}
-        />
+        >
+          <Icon as={DeleteIcon} w={6} h={6} />
+        </InputRightElement>
       </Hide>
     </InputGroup>
   );
