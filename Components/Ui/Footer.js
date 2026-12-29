@@ -81,12 +81,6 @@ export default function Footer(props) {
             >
               {props.data.milling}
             </Links>
-            <Links
-              href="/paslaugos/projektavimas"
-              _hover={{ color: props.data.link_text_color_hover }}
-            >
-              {props.data.design}
-            </Links>
           </Stack>
         </SimpleGrid>
       </Container>
